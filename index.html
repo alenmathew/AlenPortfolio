@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alen Mathew | Senior Mobile App Developer</title>
+  <meta name="description"
+    content="Portfolio of Alen Mathew — Senior Mobile App Developer with 6+ years crafting scalable cross-platform mobile experiences with Xamarin and .NET MAUI." />
+  <meta name="keywords" content="Mobile App Developer, Xamarin, .NET MAUI, C#, iOS, Android, Cross-platform" />
+  <meta name="author" content="Alen Mathew" />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">AM<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon" id="theme-icon-dark"></i>
+          <i class="fa-solid fa-sun" id="theme-icon-light"></i>
+        </button>
+        <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul class="mobile-nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+    </div>
+    <div class="hero-split">
+      <div class="hero-content">
+        <p class="hero-eyebrow cinematic-reveal" data-delay="0">Hello, I'm</p>
+        <h1 class="hero-name cinematic-reveal" data-delay="200">Alen Mathew</h1>
+        <h2 class="hero-title cinematic-reveal" data-delay="400">Senior Mobile App Developer</h2>
+        <div class="hero-tagline-wrapper cinematic-reveal" data-delay="600">
+          <p class="hero-tagline" id="animated-tagline"></p>
+          <span class="tagline-cursor"></span>
+        </div>
+        <div class="hero-cta cinematic-reveal" data-delay="800">
+          <a href="#projects" class="btn btn-primary" id="btn-view-work">View Work</a>
+          <a href="resume.pdf" class="btn btn-secondary" id="btn-resume" target="_blank"><i
+              class="fa-solid fa-download"></i> Download Resume</a>
+          <a href="#contact" class="btn btn-ghost" id="btn-contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image-col cinematic-reveal" data-delay="500">
+        <div class="hero-image-glow"></div>
+        <div class="hero-image-glass">
+          <img src="profile.jpg" alt="Alen Mathew — Senior Mobile App Developer" class="hero-profile-img" />
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator cinematic-reveal" data-delay="1200">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header scene" data-speed="0.05">
+        <p class="section-label">About</p>
+        <h2 class="section-heading">Crafting experiences<br />that matter.</h2>
+      </div>
+      <div class="about-grid scene" data-speed="0.03">
+        <div class="about-text">
+          <p class="about-lead">
+            Mobile developer with <strong>6+ years</strong> of experience building production-grade cross-platform
+            applications.
+          </p>
+          <p class="about-body">
+            Specializing in <strong>Xamarin</strong> and <strong>.NET MAUI</strong>, I architect, develop, and deploy
+            mobile apps that power real-world insurance systems across iOS, Android, and Huawei platforms. Every line of
+            code is written with scalability, performance, and user experience in mind.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-number" data-count="6">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="3">0</span><span class="stat-suffix"></span>
+            <span class="stat-label">App Stores</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="10">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Projects Delivered</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERTISE SECTION ===================== -->
+  <section id="expertise" class="section section-dark">
+    <div class="container">
+      <div class="section-header scene" data-speed="0.05">
+        <p class="section-label">Expertise</p>
+        <h2 class="section-heading">What I do best.</h2>
+      </div>
+      <div class="expertise-grid scene" data-speed="0.03">
+        <div class="expertise-card" id="expertise-cross-platform">
+          <div class="expertise-icon">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+          </div>
+          <h3>Cross-Platform Development</h3>
+          <p>Building native-quality apps for iOS, Android & Huawei from a single codebase.</p>
+        </div>
+        <div class="expertise-card" id="expertise-architecture">
+          <div class="expertise-icon">
+            <i class="fa-solid fa-layer-group"></i>
+          </div>
+          <h3>Clean Architecture</h3>
+          <p>MVVM patterns, dependency injection, and maintainable code that scales.</p>
+        </div>
+        <div class="expertise-card" id="expertise-performance">
+          <div class="expertise-icon">
+            <i class="fa-solid fa-bolt"></i>
+          </div>
+          <h3>Performance Optimization</h3>
+          <p>Fine-tuned rendering, efficient memory management, and smooth 60fps experiences.</p>
+        </div>
+        <div class="expertise-card" id="expertise-api">
+          <div class="expertise-icon">
+            <i class="fa-solid fa-plug"></i>
+          </div>
+          <h3>API Integration</h3>
+          <p>Seamless REST API integration with robust error handling and offline support.</p>
+        </div>
+        <div class="expertise-card" id="expertise-deployment">
+          <div class="expertise-icon">
+            <i class="fa-solid fa-rocket"></i>
+          </div>
+          <h3>App Deployment & Release</h3>
+          <p>End-to-end release management across App Store, Google Play & Huawei AppGallery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE SECTION ===================== -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header scene" data-speed="0.05">
+        <p class="section-label">Experience</p>
+        <h2 class="section-heading">Where I've made<br />an impact.</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item scene" data-speed="0.02">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <span class="timeline-date">2021 — Present</span>
+            <h3 class="timeline-role">Software Engineer</h3>
+            <h4 class="timeline-company">Mutakamela Insurance</h4>
+            <p class="timeline-desc">Led mobile app development for vehicle insurance platforms. Managed full release
+              cycles across App Store, Play Store, and Huawei AppGallery. Built reusable UI component systems and
+              ensured cross-platform consistency.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item scene" data-speed="0.02">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <span class="timeline-date">2024 — 2025</span>
+            <h3 class="timeline-role">Software Engineer</h3>
+            <h4 class="timeline-company">Recovery Process Enhancement</h4>
+            <p class="timeline-desc">Designed recovery management interfaces and notification workflows. Performed
+              requirement analysis and created comprehensive SRS documentation.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item scene" data-speed="0.02">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <span class="timeline-date">2023</span>
+            <h3 class="timeline-role">Software Engineer</h3>
+            <h4 class="timeline-company">Allianz — myAllianz Monitoring</h4>
+            <p class="timeline-desc">Built APIs for real-time log monitoring and integrated error tracking services for
+              the myAllianz mobile application ecosystem.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item scene" data-speed="0.02">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <span class="timeline-date">2020 — 2022</span>
+            <h3 class="timeline-role">Software Engineer</h3>
+            <h4 class="timeline-company">Allianz Africa</h4>
+            <p class="timeline-desc">Developed and released cross-platform mobile applications ensuring smooth,
+              consistent user experiences across all target platforms.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item scene" data-speed="0.02">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <span class="timeline-date">2018 — 2020</span>
+            <h3 class="timeline-role">Software Engineer</h3>
+            <h4 class="timeline-company">KTS Infotech</h4>
+            <p class="timeline-desc">Built referral systems for web platforms and designed UI components for enterprise
+              applications.</p>
+          </div>
+        </div>
+
+        <div class="timeline-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS SECTION ===================== -->
+  <section id="projects" class="section section-dark">
+    <div class="container">
+      <div class="section-header scene" data-speed="0.05">
+        <p class="section-label">Projects</p>
+        <h2 class="section-heading">Selected work.</h2>
+      </div>
+      <div class="projects-showcase">
+
+        <div class="project-block scene" data-speed="0.03">
+          <div class="project-visual">
+            <div class="project-icon-large"><i class="fa-solid fa-car-burst"></i></div>
+          </div>
+          <div class="project-details">
+            <h3>Insurance Mobile Apps</h3>
+            <p>Comprehensive cross-platform mobile applications for vehicle insurance — handling claims, policy
+              management, and real-time notifications across iOS, Android, and Huawei.</p>
+            <div class="project-tags">
+              <span>Xamarin</span>
+              <span>C#</span>
+              <span>REST API</span>
+              <span>SQLite</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-block scene" data-speed="0.03">
+          <div class="project-visual">
+            <div class="project-icon-large"><i class="fa-solid fa-chart-line"></i></div>
+          </div>
+          <div class="project-details">
+            <h3>myAllianz Monitoring App</h3>
+            <p>A specialized application for real-time log monitoring and error tracking through robust API
+              integrations, enabling proactive issue detection and resolution.</p>
+            <div class="project-tags">
+              <span>.NET MAUI</span>
+              <span>ASP.NET</span>
+              <span>SQL Server</span>
+              <span>REST API</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-block scene" data-speed="0.03">
+          <div class="project-visual">
+            <div class="project-icon-large"><i class="fa-solid fa-rotate-left"></i></div>
+          </div>
+          <div class="project-details">
+            <h3>Recovery Management System</h3>
+            <p>Recovery management interface featuring automated notification workflows, structured processes, and
+              comprehensive reporting for insurance recovery operations.</p>
+            <div class="project-tags">
+              <span>Xamarin</span>
+              <span>C#</span>
+              <span>Firebase</span>
+              <span>Push Notifications</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LIVE APPS SECTION ===================== -->
+  <section id="live-apps" class="section">
+    <div class="container">
+      <div class="section-header scene" data-speed="0.05">
+        <p class="section-label">Live Apps</p>
+        <h2 class="section-heading">Available on all<br />major platforms.</h2>
+      </div>
+      <div class="platforms-row scene" data-speed="0.03">
+        <div class="platform-badge" id="badge-appstore">
+          <div class="platform-icon">
+            <i class="fa-brands fa-apple"></i>
+          </div>
+          <div class="platform-info">
+            <span class="platform-subtitle">Download on the</span>
+            <span class="platform-name">App Store</span>
+          </div>
+        </div>
+        <div class="platform-badge" id="badge-playstore">
+          <div class="platform-icon">
+            <i class="fa-brands fa-google-play"></i>
+          </div>
+          <div class="platform-info">
+            <span class="platform-subtitle">Get it on</span>
+            <span class="platform-name">Google Play</span>
+          </div>
+        </div>
+        <div class="platform-badge" id="badge-huawei">
+          <div class="platform-icon">
+            <i class="fa-solid fa-cube"></i>
+          </div>
+          <div class="platform-info">
+            <span class="platform-subtitle">Explore it on</span>
+            <span class="platform-name">Huawei AppGallery</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS SECTION ===================== -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <div class="section-header scene" data-speed="0.05">
+        <p class="section-label">Skills</p>
+        <h2 class="section-heading">Technologies I<br />work with.</h2>
+      </div>
+      <div class="skills-grid scene" data-speed="0.03">
+        <div class="skill-chip">
+          <i class="fa-solid fa-mobile-screen-button"></i>
+          <span>Xamarin</span>
+        </div>
+        <div class="skill-chip">
+          <i class="fa-brands fa-microsoft"></i>
+          <span>.NET MAUI</span>
+        </div>
+        <div class="skill-chip">
+          <i class="fa-solid fa-code"></i>
+          <span>C#</span>
+        </div>
+        <div class="skill-chip">
+          <i class="fa-solid fa-server"></i>
+          <span>ASP.NET</span>
+        </div>
+        <div class="skill-chip">
+          <i class="fa-solid fa-database"></i>
+          <span>SQL</span>
+        </div>
+        <div class="skill-chip">
+          <i class="fa-solid fa-fire"></i>
+          <span>Firebase</span>
+        </div>
+        <div class="skill-chip">
+          <i class="fa-solid fa-plug"></i>
+          <span>REST APIs</span>
+        </div>
+        <div class="skill-chip">
+          <i class="fa-brands fa-git-alt"></i>
+          <span>Git</span>
+        </div>
+        <div class="skill-chip">
+          <i class="fa-solid fa-cloud"></i>
+          <span>Azure DevOps</span>
+        </div>
+        <div class="skill-chip">
+          <i class="fa-solid fa-window-maximize"></i>
+          <span>Visual Studio</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header scene" data-speed="0.05">
+        <p class="section-label">Contact</p>
+        <h2 class="section-heading">Let's build<br />something great.</h2>
+      </div>
+      <div class="contact-wrapper scene" data-speed="0.03">
+        <div class="contact-info">
+          <p class="contact-text">Have a project in mind or want to discuss opportunities? I'd love to hear from you.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:alenmathew975@gmail.com" class="contact-link" id="contact-email">
+              <i class="fa-regular fa-envelope"></i>
+              <span>alenmathew975@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/alen-mathew-11341b18b" target="_blank" class="contact-link"
+              id="contact-linkedin">
+              <i class="fa-brands fa-linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/alenmathew" target="_blank" class="contact-link" id="contact-github">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" onsubmit="return false;">
+          <div class="form-group">
+            <input type="text" id="form-name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="form-email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <textarea id="form-message" placeholder="Your Message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="btn-send">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">Designed & Built by <strong>Alen Mathew</strong></p>
+      <p class="footer-sub">&copy; 2026. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>
